@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+dist/
+.parcel-cache/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+thumbs.db
